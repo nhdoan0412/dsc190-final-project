@@ -4,7 +4,7 @@ export const statuses = ['Saved', 'Applied', 'Recruiter Screen', 'Online Assessm
 export const categories = ['SWE', 'AI/ML', 'Data Science', 'Other'] as const;
 export const interests = ['High', 'Medium', 'Low'] as const;
 export type Status = typeof statuses[number];
-export const isDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number(value.slice(0, 4)) >= 1900 && Number(value.slice(0, 4)) <= 2200 && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
+export const isDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number(value.slice(0, 4)) >= 1900 && Number(value.slice(0, 4)) <= 2200 && Number.isFinite(Date.parse(`${value}T00:00:00Z`)) && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
 const date = z.string().refine(isDate, 'Use a valid calendar date between 1900 and 2200.');
 const optionalDate = z.union([z.literal(''), date]);
 const shortText = z.string().trim().max(300);
