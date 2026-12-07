@@ -4,6 +4,13 @@ import { resolve } from 'node:path';
 export default defineConfig({
   base: '/dsc190-final-project/',
   plugins: [react()],
-  build: { rollupOptions: { input: { docs: resolve(import.meta.dirname, 'index.html'), app: resolve(import.meta.dirname, 'app/index.html') } } },
+  build: {
+    rollupOptions: {
+      input: {
+        docs: resolve(import.meta.dirname, 'index.html'),
+        app: resolve(import.meta.dirname, 'app/index.html'),
+      },
+    },
+  },
   test: { include: ['tests/**/*.test.ts'] },
 });
