@@ -1,1 +1,279 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>CareerTrack</title></head><body><h1>CareerTrack</h1><p>Job Application and Interview Preparation Dashboard</p><a href="./app/">Open application</a></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CareerTrack: a private, browser-based dashboard for job applications, deadlines, analytics, and interview preparation."
+    />
+    <title>CareerTrack — Project guide</title>
+    <link rel="stylesheet" href="/src/docs.css" />
+  </head>
+  <body>
+    <header class="guide-header">
+      <a class="wordmark" href="./">CareerTrack</a>
+      <nav aria-label="Guide navigation">
+        <a href="#using">How to use</a><a href="#screenshots">Screenshots</a
+        ><a href="https://github.com/nhdoan0412/dsc190-final-project">Source code</a
+        ><a class="button" href="./app/">Open application</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">DSC 190 · FINAL PROJECT · FALL 2026</p>
+        <h1>One workspace for your next career step.</h1>
+        <p class="subtitle">
+          CareerTrack<br /><span>Job Application and Interview Preparation Dashboard</span>
+        </p>
+        <p>
+          Job applications create a lot of moving parts: assessments, recruiter conversations,
+          interview preparation, and follow-ups. CareerTrack puts those details in one browser
+          workspace so students and new graduates can see what needs attention and understand how
+          their search is progressing.
+        </p>
+        <div class="actions">
+          <a class="button" href="./app/">Open CareerTrack</a
+          ><a href="https://github.com/nhdoan0412/dsc190-final-project">View public repository</a>
+        </div>
+        <p class="small">
+          No login, installation, API key, or backend required. Application data stays in your
+          browser.
+        </p>
+      </section>
+      <figure class="hero-image">
+        <img
+          src="./screenshots/dashboard.png"
+          alt="CareerTrack dashboard with 18 fictional applications, summary metrics, ranked next actions, and application analytics"
+          width="1440"
+          height="2088"
+          loading="eager"
+        />
+        <figcaption>The working dashboard, using synthetic demonstration records.</figcaption>
+      </figure>
+      <section>
+        <h2>A useful view of the entire search</h2>
+        <div class="feature-grid">
+          <article>
+            <h3>Applications and history</h3>
+            <p>
+              Track company, role, posting, location, status, salary, interest, next action,
+              deadline, and notes. Switch between a searchable table and a stage-based pipeline.
+            </p>
+          </article>
+          <article>
+            <h3>Explainable priorities</h3>
+            <p>
+              Rank next actions by deadline urgency, current stage, and personal interest. See the
+              reason behind every score, including overdue actions and offer decisions.
+            </p>
+          </article>
+          <article>
+            <h3>Meaningful analytics</h3>
+            <p>
+              Review status and role distributions, weekly application activity,
+              response/interview/offer rates, outcomes, and observed stage conversions from recorded
+              history.
+            </p>
+          </article>
+          <article>
+            <h3>Preparation and backups</h3>
+            <p>
+              Keep a checklist for each role, add custom practice tasks, and monitor completion.
+              Export JSON backups or import and export CSV.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="using">
+        <h2>Start in a few minutes</h2>
+        <ol class="steps">
+          <li>
+            <strong>Explore the demo.</strong> Open the app and select <em>Load demo data</em>.
+            Eighteen fictional applications appear with dates relative to today. Existing data is
+            preserved.
+          </li>
+          <li>
+            <strong>Add your own application.</strong> Choose <em>Add application</em>, enter the
+            company and role, and set the status, interest level, and application date. A next
+            action makes it easy to resume work.
+          </li>
+          <li>
+            <strong>Plan your next step.</strong> Add a deadline, open <em>Deadlines</em>, and
+            expand <em>Why this priority?</em>. Open any company to edit its details and preparation
+            checklist.
+          </li>
+          <li>
+            <strong>Record progress.</strong> Update status in the form or on a pipeline card. Mark
+            preparation tasks complete and save. Dashboard metrics update immediately.
+          </li>
+          <li>
+            <strong>Back up your records.</strong> Use <em>Data &amp; backups → Export JSON</em>.
+            Demo records can be cleared separately without removing your own applications.
+          </li>
+        </ol>
+      </section>
+      <section>
+        <h2>Example workflows</h2>
+        <div class="workflow-grid">
+          <article>
+            <h3>An assessment is due tomorrow</h3>
+            <p>
+              Add “Complete coding assessment” as the next action. Set tomorrow's deadline and
+              choose Online Assessment. With high interest, it scores 40 + 15 + 15 =
+              <strong>70 points</strong>. Open the role and check off relevant algorithm practice as
+              you prepare.
+            </p>
+          </article>
+          <article>
+            <h3>An interview leads to an offer</h3>
+            <p>
+              Move the role from Technical Interview to Final Interview and then Offer. The status
+              history retains each event, so historical interview and offer rates remain meaningful
+              even if the opportunity later closes. Add an offer-response deadline to keep it in the
+              action queue.
+            </p>
+          </article>
+          <article>
+            <h3>A weekly search review</h3>
+            <p>
+              Review weekly applications and response rate. Filter the table to AI/ML roles or
+              high-interest opportunities, then look for pending follow-ups. Export JSON before
+              moving to another browser or importing a new dataset.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2>How priorities and analytics work</h2>
+        <p>
+          <strong>Priority = deadline urgency + stage + interest.</strong> Overdue actions receive
+          60 urgency points; today 50; in 1–2 days 40; in 3–7 days 25; in 8–14 days 10; later or
+          missing deadlines 0. Stage adds 0–25 points and interest adds 0, 8, or 15. Rejected and
+          withdrawn roles are excluded. Offer decisions remain eligible.
+        </p>
+        <p>
+          Response, interview, and offer rates divide unique submitted applications with the
+          relevant recorded event by all submitted records. Rejections count as responses. A
+          technical or final interview counts toward interview rate. Recorded advanced stages imply
+          submission, but never imply missing intermediate stages.
+        </p>
+        <p>
+          Stage conversions require a destination event after a recorded source event. Incomplete
+          history is disclosed; the tool does not reconstruct a funnel from current status alone.
+          Current outcomes and historical rates answer different questions. Empty denominators
+          display a dash.
+        </p>
+        <p>
+          <a href="https://github.com/nhdoan0412/dsc190-final-project#analytics-definitions"
+            >Read the full metric definitions, scoring tables, and limitations</a
+          >.
+        </p>
+      </section>
+      <section id="screenshots">
+        <h2>Inside the application</h2>
+        <p>
+          These are actual Playwright screenshots of the working application with fictional data.
+        </p>
+        <div class="screenshot-grid">
+          <figure>
+            <a href="./screenshots/applications.png"
+              ><img
+                src="./screenshots/applications.png"
+                alt="Application table with search, filters, next actions, priority scores, and preparation progress"
+                width="1440"
+                height="2557"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Application management: search, filter, sort, and open any company to edit.
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="./screenshots/pipeline.png"
+              ><img
+                src="./screenshots/pipeline.png"
+                alt="Pipeline cards grouped by current application stage with status selectors"
+                width="1440"
+                height="1000"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Pipeline: see each stage and update status directly from a card.
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="./screenshots/deadlines.png"
+              ><img
+                src="./screenshots/deadlines.png"
+                alt="Upcoming and overdue next actions with an expanded priority score explanation"
+                width="1440"
+                height="1000"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Deadline queue: a deterministic score with a readable explanation.
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="./screenshots/preparation.png"
+              ><img
+                src="./screenshots/preparation.png"
+                alt="Application details dialog showing the interview preparation checklist and custom task controls"
+                width="1440"
+                height="1000"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              Preparation: standard and custom tasks saved with the application.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section>
+        <h2>Private browser storage, portable records</h2>
+        <p>
+          CareerTrack stores records in localStorage, specific to the current browser profile and
+          origin. There is no account or cloud synchronization. Clearing site data or leaving
+          private browsing can remove records, so
+          <strong>JSON export is the recommended backup</strong>.
+        </p>
+        <p>
+          Import a CareerTrack JSON backup or CSV. You can preview a merge or explicitly confirm
+          replacement. Duplicate IDs or company + role + location combinations are skipped,
+          preserving the first record. Malformed imports never replace valid stored data. Complete
+          exports retain status history and preparation tasks.
+        </p>
+        <p>
+          <a href="https://github.com/nhdoan0412/dsc190-final-project#storage-backups-and-imports"
+            >Import format, examples, and duplicate policy</a
+          >.
+        </p>
+      </section>
+      <section class="technical">
+        <h2>Implementation</h2>
+        <p>
+          React, TypeScript, Vite, lightweight CSS, and Zod validation. Pure business functions
+          handle calendar dates, priority scores, analytics, and filtering. Vitest tests the
+          business logic; Playwright tests the production build on desktop and mobile Chromium.
+          GitHub Actions verifies and deploys the app and this guide to GitHub Pages.
+        </p>
+        <p>
+          The app uses fragment navigation, so direct links and refresh work under the repository
+          path. It requires no login, remote database, paid service, or external language-model API.
+        </p>
+        <p>
+          <a href="https://github.com/nhdoan0412/dsc190-final-project#local-development"
+            >Run locally and run the tests</a
+          >
+          · <a href="./app/">Open the deployed application</a>
+        </p>
+      </section>
+    </main>
+    <footer>
+      <span>CareerTrack · DSC 190, UC San Diego · Fall 2026</span
+      ><a href="https://github.com/nhdoan0412/dsc190-final-project">Source repository</a>
+    </footer>
+  </body>
+</html>

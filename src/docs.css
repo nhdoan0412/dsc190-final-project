@@ -1,0 +1,266 @@
+:root {
+  font-family:
+    Inter,
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: #23343f;
+  background: #f7f9fa;
+  line-height: 1.7;
+  font-size: 16px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: #12656c;
+  text-underline-offset: 4px;
+}
+a:hover {
+  color: #083f45;
+}
+a:focus-visible {
+  outline: 3px solid #d49b3d;
+  outline-offset: 4px;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+h1 {
+  font-size: 3rem;
+  max-width: 760px;
+  margin: 1rem 0 1.5rem;
+}
+h2 {
+  font-size: 1.65rem;
+  margin-top: 0;
+}
+h3 {
+  font-size: 1.1rem;
+}
+p {
+  margin: 0 0 1rem;
+}
+.guide-header {
+  border-bottom: 1px solid #dce4e8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem max(2rem, calc((100vw - 1120px) / 2));
+  background: white;
+}
+.wordmark {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+  color: #203e49;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.875rem;
+}
+.button {
+  display: inline-block;
+  color: white;
+  background: #146b70;
+  border-radius: 4px;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+.button:hover {
+  background: #0c5156;
+  color: white;
+}
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 2rem;
+}
+section {
+  padding: 3rem 0;
+  border-bottom: 1px solid #dce4e8;
+  scroll-margin-top: 2rem;
+}
+.intro {
+  max-width: 850px;
+  border: 0;
+  padding: 3.5rem 0 1.2rem;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: #537880;
+  font-weight: 600;
+}
+.subtitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #345361;
+}
+.subtitle span {
+  font-size: 1rem;
+  font-weight: 400;
+}
+.intro > p:not(.eyebrow, .subtitle, .small) {
+  max-width: 770px;
+  font-size: 1.1rem;
+  color: #4b606b;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0 1rem;
+}
+.small,
+figcaption {
+  font-size: 0.8125rem;
+  color: #5c6f79;
+}
+.hero-image {
+  margin: 1rem 0 2rem;
+}
+.hero-image img {
+  max-height: 650px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #cedae0;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+.feature-grid,
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem 2.5rem;
+}
+.feature-grid article {
+  border-top: 2px solid #8badb2;
+  padding-top: 0.3rem;
+}
+.feature-grid p,
+.workflow-grid p {
+  font-size: 0.9375rem;
+  color: #4c626d;
+}
+.workflow-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.workflow-grid article {
+  padding: 1rem;
+  background: white;
+  border: 1px solid #dce4e8;
+  border-radius: 4px;
+}
+.workflow-grid h3 {
+  margin-top: 0;
+}
+.steps {
+  padding-left: 1.5rem;
+}
+.steps li {
+  padding-left: 0.6rem;
+  margin: 1rem 0;
+  max-width: 900px;
+}
+.screenshot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.screenshot-grid figure {
+  margin: 0;
+  min-width: 0;
+}
+.screenshot-grid img {
+  border: 1px solid #ccd9e0;
+  max-height: 380px;
+  object-fit: cover;
+  object-position: top;
+  width: 100%;
+}
+figcaption {
+  padding: 0.65rem 0;
+}
+.technical {
+  border: 0;
+}
+footer {
+  border-top: 1px solid #dce4e8;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.8125rem;
+  color: #596d78;
+  max-width: 1120px;
+  margin: auto;
+}
+@media (max-width: 760px) {
+  .guide-header {
+    padding: 1rem;
+    align-items: flex-start;
+  }
+  .guide-header nav {
+    gap: 0.7rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .guide-header nav > a:not(.button) {
+    font-size: 0.75rem;
+  }
+  main {
+    padding: 0 1.2rem;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+  .intro {
+    padding-top: 2.5rem;
+  }
+  .feature-grid,
+  .workflow-grid,
+  .screenshot-grid {
+    grid-template-columns: 1fr;
+  }
+  .actions {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .hero-image img {
+    max-height: 500px;
+  }
+  section {
+    padding: 2rem 0;
+  }
+  .guide-header nav a:first-child {
+    display: none;
+  }
+  footer {
+    padding: 1rem;
+    flex-direction: column;
+  }
+  .small {
+    font-size: 0.8125rem;
+  }
+}
