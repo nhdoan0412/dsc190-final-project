@@ -1,0 +1,4 @@
+option: web
+repo: https://github.com/nhdoan0412/dsc190-final-project
+page: https://nhdoan0412.github.io/dsc190-final-project/
+app: https://nhdoan0412.github.io/dsc190-final-project/app/
